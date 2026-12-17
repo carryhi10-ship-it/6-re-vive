@@ -1,0 +1,8 @@
+# macOS system files
+.DS_Store
+._*
+
+# Original uncompressed backups & source docs (exclude from public GitHub Pages deploy)
+_originals/
+*.docx
+assets/README.md
