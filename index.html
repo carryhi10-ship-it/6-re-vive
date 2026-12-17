@@ -35,9 +35,9 @@
       <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
         <a href="#company"><span class="nav-idx">01</span>PULSEWAVE</a>
         <a href="#worldview"><span class="nav-idx">02</span>WORLDVIEW</a>
-        <a href="#film"><span class="nav-idx">03</span>FILM</a>
-        <a href="#lyrics"><span class="nav-idx">04</span>LYRICS</a>
-        <a href="#members"><span class="nav-idx">05</span>AGENTS</a>
+        <a href="#members"><span class="nav-idx">03</span>AGENTS</a>
+        <a href="#film"><span class="nav-idx">04</span>FILM</a>
+        <a href="#lyrics"><span class="nav-idx">05</span>LYRICS</a>
         <a href="#archive"><span class="nav-idx">06</span>ARCHIVE</a>
       </nav>
 
@@ -65,9 +65,9 @@
     <div class="mobile-drawer-inner">
       <a href="#company" class="mobile-link"><span>01</span>PULSEWAVE</a>
       <a href="#worldview" class="mobile-link"><span>02</span>WORLDVIEW &amp; ECHO</a>
-      <a href="#film" class="mobile-link"><span>03</span>TEASER &amp; MV</a>
-      <a href="#lyrics" class="mobile-link"><span>04</span>LYRICS</a>
-      <a href="#members" class="mobile-link"><span>05</span>HEALING AGENTS</a>
+      <a href="#members" class="mobile-link"><span>03</span>HEALING AGENTS</a>
+      <a href="#film" class="mobile-link"><span>04</span>TEASER &amp; MV</a>
+      <a href="#lyrics" class="mobile-link"><span>05</span>LYRICS</a>
       <a href="#archive" class="mobile-link"><span>06</span>IDENTITY &amp; ARCHIVE</a>
     </div>
   </div>
@@ -300,168 +300,12 @@
     </section>
 
     <!-- =====================================================
-         03. FILM — TEASER & MUSIC VIDEO
-         ===================================================== -->
-    <section class="section" id="film">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-index">03</div>
-          <div class="section-heading-group">
-            <p class="section-kicker">SCREENING ROOM</p>
-            <h2 class="section-title">TEASER &amp; MUSIC VIDEO</h2>
-          </div>
-          <p class="section-tag">1ST SINGLE FILM</p>
-        </div>
-
-        <div class="film-controls reveal" role="tablist" aria-label="영상 선택">
-          <button type="button" class="film-tab active" role="tab" aria-selected="true" data-film="teaser">
-            <span class="tab-code">01</span>
-            <span class="tab-name">TEASER FILM</span>
-            <span class="tab-duration">00:15</span>
-          </button>
-          <button type="button" class="film-tab" role="tab" aria-selected="false" data-film="mv">
-            <span class="tab-code">02</span>
-            <span class="tab-name">〈COLOR RUSH〉 MV</span>
-            <span class="tab-duration">01:35</span>
-          </button>
-        </div>
-
-        <div class="cinema-frame reveal" id="cinemaFrame">
-          <!-- Minimalist corner brackets -->
-          <span class="corner tl" aria-hidden="true"></span>
-          <span class="corner tr" aria-hidden="true"></span>
-          <span class="corner bl" aria-hidden="true"></span>
-          <span class="corner br" aria-hidden="true"></span>
-
-          <video id="filmPlayer" class="cinema-video" controls playsinline preload="metadata">
-            <source id="filmSource" src="assets/video/teaser.mp4" type="video/mp4" />
-          </video>
-
-          <!-- Sleek Standby Overlay (shown automatically when video file is not yet placed) -->
-          <div class="cinema-standby" id="cinemaStandby">
-            <div class="standby-top">
-              <span class="mono-label" id="standbyCode">CHANNEL 01 // TEASER</span>
-              <span class="mono-label" id="standbyDuration">RUNTIME ~00:30</span>
-            </div>
-            <div class="standby-center">
-              <div class="standby-play-ring" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none">
-                  <circle cx="32" cy="32" r="30" stroke="rgba(255,255,255,0.35)" stroke-width="1" />
-                  <polygon points="27,22 44,32 27,42" fill="#FFFFFF" />
-                </svg>
-              </div>
-              <h3 class="standby-title" id="standbyTitle">〈COLOR RUSH〉 OFFICIAL TEASER</h3>
-              <p class="standby-desc" id="standbyDesc">
-                2099년의 긴급 구조 신호와 네 요원의 시공간 이동을 담은 티저 영상
-              </p>
-              <span class="asset-hint" id="standbyPath">READY FOR FILE: assets/video/teaser.mp4</span>
-            </div>
-            <div class="standby-bottom">
-              <span class="mono-label">FORMAT: 16:9 HD</span>
-              <span class="mono-label">STATUS: STANDBY</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         04. LYRICS — 〈COLOR RUSH〉
-         ===================================================== -->
-    <section class="section" id="lyrics">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-index">04</div>
-          <div class="section-heading-group">
-            <p class="section-kicker">1ST SINGLE TRACK SHEET</p>
-            <h2 class="section-title">〈COLOR RUSH〉 LYRICS</h2>
-          </div>
-          <p class="section-tag">TRACK 01 // HYPERPOP</p>
-        </div>
-
-        <div class="lyrics-layout reveal">
-          <!-- Left Sticky Track Meta, Minimal Audio Player & Member Part Filter -->
-          <aside class="lyrics-sidebar">
-            <div class="track-card">
-              <div class="track-card-top">
-                <span class="mono-label">TRACK 01 // TITLE</span>
-                <span class="mono-tag">HYPERPOP</span>
-              </div>
-              <div class="track-cover-row">
-                <div class="track-thumb">
-                  <img src="assets/brand/album-cover.jpg" alt="COLOR RUSH 앨범 커버" class="slot-img" />
-                  <div class="slot-placeholder">
-                    <span class="ph-num">01</span>
-                  </div>
-                </div>
-                <div>
-                  <h3 class="track-title">COLOR RUSH</h3>
-                  <p class="track-artist">RE:VIVE — PULSEWAVE</p>
-                </div>
-              </div>
-
-              <!-- Minimalist Audio Player -->
-              <div class="audio-bar" id="audioBar">
-                <audio id="trackAudio" preload="metadata">
-                  <source src="assets/audio/color-rush.mp3" type="audio/mpeg" />
-                </audio>
-                <button type="button" class="audio-play-btn" id="audioPlayBtn" aria-label="음원 재생">
-                  <span id="audioPlayIcon">▶</span>
-                </button>
-                <div class="audio-progress-wrap">
-                  <div class="audio-time-row">
-                    <span class="mono-label" id="audioStatusLabel">READY // COLOR RUSH</span>
-                    <span class="mono-label" id="audioTime">00:00 / 01:31</span>
-                  </div>
-                  <div class="audio-track-rail" id="audioRail" role="slider" aria-label="재생 위치" tabindex="0">
-                    <div class="audio-track-fill" id="audioFill"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Member Part Filter -->
-            <div class="part-filter-box">
-              <div class="part-filter-head">
-                <span class="mono-label">PART HIGHLIGHT</span>
-                <span class="mono-label" id="partFilterCount">ALL PARTS</span>
-              </div>
-              <div class="part-filter-btns" role="group" aria-label="멤버별 파트 하이라이트">
-                <button type="button" class="part-btn active" data-part="all">ALL</button>
-                <button type="button" class="part-btn" data-part="lucy" style="--agent-color: var(--c-lucy)">
-                  <i class="part-dot"></i>LUCY
-                </button>
-                <button type="button" class="part-btn" data-part="sero" style="--agent-color: var(--c-sero)">
-                  <i class="part-dot"></i>SERO
-                </button>
-                <button type="button" class="part-btn" data-part="rion" style="--agent-color: var(--c-rion)">
-                  <i class="part-dot"></i>RION
-                </button>
-                <button type="button" class="part-btn" data-part="joy" style="--agent-color: var(--c-joy)">
-                  <i class="part-dot"></i>JOY
-                </button>
-              </div>
-              <p class="part-filter-hint">
-                멤버를 선택하면 해당 요원의 가창 파트와 시그니처 컬러가 가사 시트에 하이라이트됩니다.
-              </p>
-            </div>
-          </aside>
-
-          <!-- Right Editorial Lyrics Sheet -->
-          <div class="lyrics-sheet" id="lyricsSheet" aria-live="polite">
-            <!-- Populated cleanly from LYRICS_DATA in js/main.js -->
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         05. MEMBERS — 4 SPECIAL HEALING AGENTS
+         03. MEMBERS — 4 SPECIAL HEALING AGENTS
          ===================================================== -->
     <section class="section" id="members">
       <div class="container">
         <div class="section-header reveal">
-          <div class="section-index">05</div>
+          <div class="section-index">03</div>
           <div class="section-heading-group">
             <p class="section-kicker">SPECIAL HEALING AGENTS</p>
             <h2 class="section-title">4 AGENTS, 4 COLORS</h2>
@@ -616,6 +460,162 @@
             <p class="body-copy" id="dossierDesc">
               빛을 뜻하는 라틴어 ‘룩스(Lux)’에서 이름을 땄으며, 레몬 옐로우 컬러와 도파민을 담당합니다. ENFJ 성향으로 지친 사람들에게 가장 먼저 텐션을 불어넣는 활력 점화기 역할을 맡고 있습니다.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         04. FILM — TEASER & MUSIC VIDEO
+         ===================================================== -->
+    <section class="section" id="film">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">04</div>
+          <div class="section-heading-group">
+            <p class="section-kicker">SCREENING ROOM</p>
+            <h2 class="section-title">TEASER &amp; MUSIC VIDEO</h2>
+          </div>
+          <p class="section-tag">1ST SINGLE FILM</p>
+        </div>
+
+        <div class="film-controls reveal" role="tablist" aria-label="영상 선택">
+          <button type="button" class="film-tab active" role="tab" aria-selected="true" data-film="teaser">
+            <span class="tab-code">01</span>
+            <span class="tab-name">TEASER FILM</span>
+            <span class="tab-duration">00:15</span>
+          </button>
+          <button type="button" class="film-tab" role="tab" aria-selected="false" data-film="mv">
+            <span class="tab-code">02</span>
+            <span class="tab-name">〈COLOR RUSH〉 MV</span>
+            <span class="tab-duration">01:35</span>
+          </button>
+        </div>
+
+        <div class="cinema-frame reveal" id="cinemaFrame">
+          <!-- Minimalist corner brackets -->
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <video id="filmPlayer" class="cinema-video" controls playsinline preload="metadata">
+            <source id="filmSource" src="assets/video/teaser.mp4" type="video/mp4" />
+          </video>
+
+          <!-- Sleek Standby Overlay (shown automatically when video file is not yet placed) -->
+          <div class="cinema-standby" id="cinemaStandby">
+            <div class="standby-top">
+              <span class="mono-label" id="standbyCode">CHANNEL 01 // TEASER</span>
+              <span class="mono-label" id="standbyDuration">RUNTIME ~00:30</span>
+            </div>
+            <div class="standby-center">
+              <div class="standby-play-ring" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="30" stroke="rgba(255,255,255,0.35)" stroke-width="1" />
+                  <polygon points="27,22 44,32 27,42" fill="#FFFFFF" />
+                </svg>
+              </div>
+              <h3 class="standby-title" id="standbyTitle">〈COLOR RUSH〉 OFFICIAL TEASER</h3>
+              <p class="standby-desc" id="standbyDesc">
+                2099년의 긴급 구조 신호와 네 요원의 시공간 이동을 담은 티저 영상
+              </p>
+              <span class="asset-hint" id="standbyPath">READY FOR FILE: assets/video/teaser.mp4</span>
+            </div>
+            <div class="standby-bottom">
+              <span class="mono-label">FORMAT: 16:9 HD</span>
+              <span class="mono-label">STATUS: STANDBY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         05. LYRICS — 〈COLOR RUSH〉
+         ===================================================== -->
+    <section class="section" id="lyrics">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">05</div>
+          <div class="section-heading-group">
+            <p class="section-kicker">1ST SINGLE TRACK SHEET</p>
+            <h2 class="section-title">〈COLOR RUSH〉 LYRICS</h2>
+          </div>
+          <p class="section-tag">TRACK 01 // HYPERPOP</p>
+        </div>
+
+        <div class="lyrics-layout reveal">
+          <!-- Left Sticky Track Meta, Minimal Audio Player & Member Part Filter -->
+          <aside class="lyrics-sidebar">
+            <div class="track-card">
+              <div class="track-card-top">
+                <span class="mono-label">TRACK 01 // TITLE</span>
+                <span class="mono-tag">HYPERPOP</span>
+              </div>
+              <div class="track-cover-row">
+                <div class="track-thumb">
+                  <img src="assets/brand/album-cover.jpg" alt="COLOR RUSH 앨범 커버" class="slot-img" />
+                  <div class="slot-placeholder">
+                    <span class="ph-num">01</span>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="track-title">COLOR RUSH</h3>
+                  <p class="track-artist">RE:VIVE — PULSEWAVE</p>
+                </div>
+              </div>
+
+              <!-- Minimalist Audio Player -->
+              <div class="audio-bar" id="audioBar">
+                <audio id="trackAudio" preload="metadata">
+                  <source src="assets/audio/color-rush.mp3" type="audio/mpeg" />
+                </audio>
+                <button type="button" class="audio-play-btn" id="audioPlayBtn" aria-label="음원 재생">
+                  <span id="audioPlayIcon">▶</span>
+                </button>
+                <div class="audio-progress-wrap">
+                  <div class="audio-time-row">
+                    <span class="mono-label" id="audioStatusLabel">READY // COLOR RUSH</span>
+                    <span class="mono-label" id="audioTime">00:00 / 01:31</span>
+                  </div>
+                  <div class="audio-track-rail" id="audioRail" role="slider" aria-label="재생 위치" tabindex="0">
+                    <div class="audio-track-fill" id="audioFill"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Member Part Filter -->
+            <div class="part-filter-box">
+              <div class="part-filter-head">
+                <span class="mono-label">PART HIGHLIGHT</span>
+                <span class="mono-label" id="partFilterCount">ALL PARTS</span>
+              </div>
+              <div class="part-filter-btns" role="group" aria-label="멤버별 파트 하이라이트">
+                <button type="button" class="part-btn active" data-part="all">ALL</button>
+                <button type="button" class="part-btn" data-part="lucy" style="--agent-color: var(--c-lucy)">
+                  <i class="part-dot"></i>LUCY
+                </button>
+                <button type="button" class="part-btn" data-part="sero" style="--agent-color: var(--c-sero)">
+                  <i class="part-dot"></i>SERO
+                </button>
+                <button type="button" class="part-btn" data-part="rion" style="--agent-color: var(--c-rion)">
+                  <i class="part-dot"></i>RION
+                </button>
+                <button type="button" class="part-btn" data-part="joy" style="--agent-color: var(--c-joy)">
+                  <i class="part-dot"></i>JOY
+                </button>
+              </div>
+              <p class="part-filter-hint">
+                멤버를 선택하면 해당 요원의 가창 파트와 시그니처 컬러가 가사 시트에 하이라이트됩니다.
+              </p>
+            </div>
+          </aside>
+
+          <!-- Right Editorial Lyrics Sheet -->
+          <div class="lyrics-sheet" id="lyricsSheet" aria-live="polite">
+            <!-- Populated cleanly from LYRICS_DATA in js/main.js -->
           </div>
         </div>
       </div>
